@@ -93,4 +93,4 @@ isteğe bağlıdır ve verilmezse `Fotoğrafçılık` olarak kaydedilir.
 
 ## GitHub
 
-[Işık Defteri GitHub deposu](https://github.com/Hinzuryunus38/isik-rehberi)
+[Işık Defteri GitHub deposu](https://github.com/Hinzuryunus38/isik-defteri)

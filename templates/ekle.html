@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+
+{% block title %}İçerik Ekle | Işık Defteri{% endblock %}
+
+{% block content %}
+<section class="page-intro">
+    <p class="eyebrow">Deftere katkıda bulun</p>
+    <h1>Yeni içerik ekle</h1>
+    <p>Öğrendiğin bir fotoğrafçılık bilgisini kısa ve anlaşılır biçimde paylaş.</p>
+</section>
+
+<form id="icerik-formu" class="content-form">
+    <div class="form-field">
+        <label for="baslik">Başlık</label>
+        <input id="baslik" name="baslik" type="text" required>
+    </div>
+
+    <div class="form-field">
+        <label for="aciklama">Açıklama</label>
+        <textarea id="aciklama" name="aciklama" rows="6" required></textarea>
+    </div>
+
+    <div class="form-field">
+        <label for="bilgi">Kategori</label>
+        <input id="bilgi" name="bilgi" type="text" value="Fotoğrafçılık" required>
+    </div>
+
+    <button class="button-link" type="submit">İçeriği kaydet</button>
+    <p id="form-durumu" class="notice" role="status" aria-live="polite"></p>
+</form>
+<noscript>İçerik eklemek için tarayıcınızda JavaScript etkin olmalıdır.</noscript>
+{% endblock %}

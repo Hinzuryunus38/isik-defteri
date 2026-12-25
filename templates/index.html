@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+
+{% block title %}Ana Sayfa | Işık Defteri{% endblock %}
+
+{% block content %}
+<section class="hero">
+    <p class="eyebrow">Fotoğrafçılığa ilk adımın</p>
+    <h1>Işık Defteri</h1>
+    <p class="lead">Fotoğraf makinenle daha bilinçli ve yaratıcı kareler yakalaman için küçük bir başlangıç rehberi.</p>
+    <p>Fotoğrafçılığa yeni başlayanlar için hazırlanan bu sitede temel kavramları sade anlatımlarla keşfedebilir, öğrendiklerini kendi notlarınla zenginleştirebilirsin.</p>
+    <a class="button-link" href="{{ url_for('icerikler_sayfasi') }}">İçerikleri keşfet</a>
+</section>
+
+<section class="summary-panel" aria-labelledby="summary-title">
+    <h2 id="summary-title">Birlikte öğreniyoruz</h2>
+    <p>Defterde şu anda <strong>{{ icerik_sayisi }}</strong> içerik var.</p>
+    <a href="{{ url_for('icerikler_sayfasi') }}">Tüm içerikleri gör <span aria-hidden="true">→</span></a>
+</section>
+{% endblock %}

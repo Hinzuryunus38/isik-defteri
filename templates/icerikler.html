@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+
+{% block title %}İçerikler | Işık Defteri{% endblock %}
+
+{% block content %}
+<section class="page-intro">
+    <p class="eyebrow">Fotoğrafçılık notları</p>
+    <h1>İçerikler</h1>
+    <p>Temel kavramları incele, yeni öğrendiklerini kendi çekimlerinde dene.</p>
+</section>
+
+<div class="search-controls">
+    <label for="icerik-arama">Başlıklarda ara</label>
+    <div class="search-row">
+        <input id="icerik-arama" type="search" autocomplete="off" disabled>
+        <button id="arama-temizle" class="clear-button" type="button" disabled>Temizle</button>
+    </div>
+</div>
+
+<p id="icerik-durumu" class="notice" role="status" aria-live="polite">İçerikler yükleniyor…</p>
+<p id="sonuc-sayaci" class="notice" role="status" aria-live="polite" hidden></p>
+<p id="eslesme-yok" class="notice" role="status" hidden>Aramanla eşleşen içerik bulunamadı.</p>
+<section id="icerik-listesi" class="content-grid" aria-label="Fotoğrafçılık içerikleri"></section>
+{% endblock %}
